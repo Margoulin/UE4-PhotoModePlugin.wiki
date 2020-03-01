@@ -1,22 +1,13 @@
-# Overview
-### [Quick start](Quick-start)	 
+# Summary
 
- [Examples](Examples)	
+ [Home](Home)	
 
- [Features](Features)	
+# How To Use
+ [How to Use : Provided Samples](How-to-use---Provided-Samples)	
 
-# Test Design	
- [Interfaces](Interfaces)	
+ [How to Use : Animation Pose System](How-to-Use---Animation-Pose-System)	
 
- [XML specification](XML-specification)	
+ [How to Use : From scratch](How-to-Use---From-scratch)	
 
- [Test_create tool](Test_create-tool)	
-
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
+# Support
+ [F.A.Q](F.A.Q)	
