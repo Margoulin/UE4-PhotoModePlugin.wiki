@@ -9,15 +9,15 @@ At last, a gallery function library provide tools to load saved screenshot as UT
 **Feature List**
 
 * Photo part
-1. High resolution screenshots
-2. Custom resolution (4K/custom aspect ratios)
-3. Photo layers, can use overlay textures as frames or logos
-4. Color LUT support (and examples too)
-5. Possibility to tweak post process settings in order to enhanced photo quality (Vignetting, Brightness, Saturation, Grain, Chromatic Aberration)
-5. Gallery functions to load screenshots
+    1. High resolution screenshots
+    2. Custom resolution (4K/custom aspect ratios)
+    3. Photo layers, can use overlay textures as frames or logos
+    4. Color LUT support (and examples too)
+    5. Possibility to tweak post process settings in order to enhanced photo quality (Vignetting, Brightness, Saturation, Grain, Chromatic Aberration)
+    6. Gallery functions to load screenshots
 
 * Animation pose part
 
-1. Snapshot of current skeletal mesh
-2. Pose List assets to gather all models poses
-3. Pose player
+    1. Snapshot of current skeletal mesh
+    2. Pose List assets to gather all models poses
+    3. Pose player
