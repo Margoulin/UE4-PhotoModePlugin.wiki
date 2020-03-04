@@ -1,3 +1,5 @@
+# Character Blueprint
+
 To you the animation pose system, first you have to create a character blueprint class.
 It's necessary to edit some basic settings, because this character won't behave as a usual character.
 First, the pawn orientation, because you don't want the character to rotate with your controller rotation.
