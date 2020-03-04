@@ -8,3 +8,4 @@ Then just setup the mesh and it's new animation blueprint (I'll detail the creat
 
 # Animation Blueprint
 
+# Poses
