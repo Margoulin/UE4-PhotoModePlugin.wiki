@@ -4,6 +4,15 @@ To take photo with the Photo Camera Component, you have the TakeScreenshot funct
 
 Post Processing : 
 
+Before entering the photo session, you can choose to copy the current camera Post Process Settings (if you are not using the Photo Camera as Main Camera) to keep the same tone.
+Then you can toggle different effects directly from the camera such as : 
+- Brightness
+- Saturation
+- Grain
+- ChromaticAberration
+- Vignetting
+- Filters (Color LUT)
+- Overlay textures (Frames and logo)
 
 Other :
 
