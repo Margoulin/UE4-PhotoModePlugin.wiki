@@ -1,1 +1,1 @@
-PLACEHOLDER
+To take photo with the Photo Camera Component, you have the TakeScreenshot function, that take a resolution width and height. Even if you're in game resolution is 1080p, you can force 4K resolution if you want. During the short screenshot period, the engine will change it's render resolution.
