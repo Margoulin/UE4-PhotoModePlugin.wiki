@@ -7,7 +7,7 @@
 
  [How to Use : Photo Camera Component](How-To-Use-Photo-Camera-Component)
 
- [How to Use : Photo Pose Player Component](How-to-Use-Animation-Pose-System) 
+ [How to Use : Photo Pose Player Component](How-to-Use-Photo-Pose-Player-Component) 
 
  [How to Use : Provided Samples](How-to-use-Provided-Samples)	
 
