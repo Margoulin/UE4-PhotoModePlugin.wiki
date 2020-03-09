@@ -1,16 +1,17 @@
 All of the provided samples relies on the Third Person Sample Blueprint.
 So you'll have to setup things first to be able to use that blueprint.
 In the project settings, in the Input page you have to add at least:
--A Turn axis
--A Lookup axis
--A Move Forward axis
--A Move Backward axis
--A Crouch action
--A Jump action
+
+- A Turn axis
+- A Lookup axis
+- A Move Forward axis
+- A Move Backward axis
+- A Crouch action
+- A Jump action
 
 Then, to use the photo mode inputs:
--A PhotoMode action
--A Gallery Action
+- A PhotoMode action
+- A Gallery Action
 
 Then in the collision page, you have to add a new Trace Channel (named PhotoCamera in my project but feel free to choose another name). It has to be the gameChannel1, or you'll have to edit the sample blueprint if this slot is already taken by another custom channel.
 
