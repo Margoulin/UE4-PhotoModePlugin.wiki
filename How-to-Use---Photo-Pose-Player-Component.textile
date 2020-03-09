@@ -1,3 +1,5 @@
+To use that component you have to attach it on the character blueprint that contain the target skeletal mesh. During the BeginPlay, it will automatically grab the mesh from the character.
+
 To create a pose, you have a easy flow that you can follow.
 If you want to take a pose from an existing animation, you can select an animation, pause the player during the wanted pose and then click Create Asset/Create Animation/CurrentPose.
 
