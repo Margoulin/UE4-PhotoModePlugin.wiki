@@ -9,10 +9,8 @@ You can also spawn the PhotoSpectatorPawn that will not change your current came
 
 Now, if you decide to use the pose system, you'll need more setup. In the non-spawning photo character case, you can, create a state in your current animation blueprint to have easy transitions, and then make the PhotoPosePlayerComponent play Anim montage over it.
 
-In the case of using a photo character, you have first to hide the main character, the most efficient way is disable the render of your mesh. Finally just spawn your created character and use the CopyMeshPose from it's PhotoPosePlayerComponent.
-
 ## With Photo Character
-
+In the case of using a photo character, you have first to hide the main character, the most efficient way is disable the render of your mesh. Finally just spawn your created character and use the CopyMeshPose from it's PhotoPosePlayerComponent.
 
 # Photo Character
 ## Character Blueprint
