@@ -1,3 +1,19 @@
+# Main Classes
+
+All depends on if you want to spawn a photo character. In this case it will be a little bit longer.
+
+## Without Photo Character
+When you got your main character ready, you just have to add a PhotoMode action that trigger the photo session.
+From that point, you can choose to pause the world, in that case, don't forget to make your interactable component tickable when paused (the camera and spring arm for example). The easiest way to setup the whole thing is to replace the camera by a photo camera in your blueprint and you are ready to go.
+You can also spawn the PhotoSpectatorPawn that will not change your current camera settings.
+
+Now, if you decide to use the pose system, you'll need more setup. In the non-spawning photo character case, you can, create a state in your current animation blueprint to have easy transitions, and then make the PhotoPosePlayerComponent play Anim montage over it.
+
+In the case of using a photo character, you have first to hide the main character, the most efficient way is disable the render of your mesh. Finally just spawn your created character and use the CopyMeshPose from it's PhotoPosePlayerComponent.
+
+## With Photo Character
+
+
 # Photo Character
 ## Character Blueprint
 
