@@ -19,6 +19,7 @@ Then in the collision page, you have to add a new Trace Channel (named PhotoCame
 
 Then, in the world settings, just you use the SamplePhotoGameMode and you are ready to go.
 It's possible to switch between 4 PlayerController, each one got a different sample.
+To switch between one and another, just change the controller reference in the game mode.
 
 # SamplePhotoController_AnimTransition
 
