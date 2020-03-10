@@ -1,4 +1,4 @@
-* Basics
+# Basics
 
 All of the provided samples relies on the Third Person Sample Blueprint.
 So you'll have to setup things first to be able to use that blueprint.
@@ -20,20 +20,20 @@ Then in the collision page, you have to add a new Trace Channel (named PhotoCame
 Then, in the world settings, just you use the SamplePhotoGameMode and you are ready to go.
 It's possible to switch between 4 PlayerController, each one got a different sample.
 
-* SamplePhotoController_AnimTransition
+# SamplePhotoController_AnimTransition
 
 When entering photo mode, this controller won't spawn a photo character. It will transition to a photo state (animation wise) and also use the pawn camera.
 
-* SamplePhotoController_AnimTransition_Spectate
+# SamplePhotoController_AnimTransition_Spectate
 
 When entering photo mode, this controller too won't spawn a photo character, but instead of using the character camera, it will spawn the PhotoSpectatorPawn, who can move freely in the space.
 
-* SamplePhotoController_SpawnPossess
+# SamplePhotoController_SpawnPossess
 
 When entering photo mode, this controller will spawn a photo character. That's mean this character will use the snapshot pose of the main one. Because the world is paused, it won't alter the gameplay in any way.
 The photo character itslef has a PhotoCamera to take photos with.
 
-* SamplePhotoController_SpawnSpecPossess
+# SamplePhotoController_SpawnSpecPossess
 
 When entering photo mode, this controller will spawn a photo character. That's mean this character will use the snapshot pose of the main one. Because the world is paused, it won't alter the gameplay in any way.
 But this time, the photo character won't use the attached photo camera. Instead the controller will spawn the PhotoSpectatorPawn.
