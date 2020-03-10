@@ -13,8 +13,12 @@ if you use both body and face poses, before linking to the output pose, you have
 
 ## References
 [R0] : PluginsFolder/Samples/AnimStarterPack/SamplePhotoCharacterAnimationBP.uasset
+
     The event graph of this file is showing how the sample animation blueprint is getting the snapshot pose.
+
 [R1] : PluginsFolder/Samples/AnimStarterPack/SamplePhotoCharacterAnimationBP.uasset
     1- In the anim graph of this file, you can see how the Base Pose variable is linked to two nodes, one for the face, and one for the body
+
     2- At the same place, the upper slot node is using the "DefaultGroup" to play the body montage, and the lower one is using the "FaceGroup" to play the face montage
+
     3- Same graph, you can find the layered blend per bone node which is blending the face and body montage at the neck_01 bone of the character
